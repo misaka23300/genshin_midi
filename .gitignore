@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# 测试
+.pytest_cache/
+.coverage
+
+# 编辑器
+.idea/
+.vscode/
+
+# 输出
+out/
+*.mid
